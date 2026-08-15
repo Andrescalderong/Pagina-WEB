@@ -1,0 +1,21 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Netlify
+.netlify/
+
+# Dependencias (el sitio no las usa, pero evita subirlas por accidente)
+node_modules/
+
+# Nunca subir credenciales
+.env
+.env.*
+*.pem
+*.key
+*-recovery-codes.txt

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada — Andrés Calderón</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f172a'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Georgia,serif' fill='%23c8a45e' text-anchor='middle'%3EAC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (e) { /* sin almacenamiento: se usa el tema del sistema */ }
+  })();
+</script>
+</head>
+<body>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Error 404</p>
+      <h1 class="hero-title">Esta página no <span class="accent">existe</span>.</h1>
+      <p class="hero-lead">
+        El enlace que seguiste puede estar roto o el contenido pudo haberse movido.
+      </p>
+      <div class="hero-actions">
+        <!-- Rutas relativas: funcionan igual en Netlify (raíz) y en
+             GitHub Pages (subcarpeta /Pagina-WEB/). -->
+        <a class="btn btn-primary" href="index.html">Volver al inicio</a>
+        <a class="btn btn-ghost" href="index.html#contacto">Contactar</a>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
